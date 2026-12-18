@@ -13,22 +13,25 @@
 @media(max-width:740px){.intro .animal-wheel{height:auto}.intro{padding-top:22px}.image-panel .asset-grid{grid-template-columns:1fr 1fr}.score-import textarea{font-size:16px}.direct-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.direct-row input[type=number]{width:61px;font-size:16px}.manual-details>summary{gap:7px}.manual-details>summary strong{font-size:17px}.manual-details>summary .section-icon{width:33px;height:33px;font-size:18px}.manual-details>summary small{font-size:11px}.import-actions .outline,.import-actions .primary{font-size:12px;padding:10px 7px}.imported-info{align-items:flex-start;flex-direction:column}.imported-info button{align-self:flex-end}}
 @media(max-width:360px){.image-panel .asset-grid{grid-template-columns:1fr}.direct-grid{grid-template-columns:1fr 1fr;gap:5px}.direct-row input[type=number]{width:46px}.direct-row .animal-mini{font-size:17px}.manual-details>summary strong{font-size:16px}}
 .score-kind-row{margin-bottom:14px}.score-kind-row>label{margin-bottom:6px}.score-kind-row select{padding:10px 12px;font-size:14px}.score-kind-row .subnote{margin:5px 0 0}.score-kind-row .subnote{font-size:12px}
+/* Mobile-friendly entry and sharing */
+.quick-nav{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 18px}.quick-nav a{display:inline-flex;justify-content:center;align-items:center;padding:10px 14px;border:1px solid #dce4d8;background:#fffefa;border-radius:12px;font-size:14px;font-weight:680;color:var(--green);min-height:44px}.quick-nav a:hover{background:#e5efe2}.quick-nav a:first-child{background:var(--green);color:#fff;border-color:var(--green)}.editor>section{scroll-margin-top:84px}.score-settings{background:#f4f6ef;border:1px solid #e3e8dc;border-radius:10px;padding:11px 13px}.score-settings summary{cursor:pointer;font-size:14px;font-weight:680;color:var(--green)}.score-settings[open]>summary{margin-bottom:10px}.score-settings select{font-size:16px}.share-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:9px}.share-actions button{width:100%;min-height:44px;font-size:14px}.result-footer #save-png{font-size:16px;min-height:48px}.identity input{font-size:16px}.check-option{font-size:14px}.direct-row label{font-size:14px}.direct-row input[type=number]{min-height:44px}.rank-name small{font-size:12px}.rank-score{font-size:15px}.ooc-guide pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:330px;overflow:auto;font-size:13px}.ooc-guide #prompt-length{float:right;color:var(--muted);font-weight:500}.score-import textarea{min-height:120px}.import-actions .outline,.import-actions .primary{min-height:46px;font-size:14px}
+@media(max-width:740px){.quick-nav{display:grid;grid-template-columns:1fr 1fr;gap:7px}.quick-nav a{font-size:14px;padding:10px 5px}.intro .animal-wheel{display:none}.intro{padding-top:18px;padding-bottom:15px}.intro h1{font-size:32px}.intro p{font-size:15px}.panel{padding:18px}.editor{gap:11px}.check-options{grid-template-columns:1fr}.check-option{font-size:14px;padding:11px}.score-import textarea{min-height:108px}.check-title small,.manual-details>summary small,.detail-block summary small{font-size:13px}.direct-row label{font-size:13px}.mobile-result:not([hidden]){bottom:max(16px,env(safe-area-inset-bottom));min-height:46px;font-size:14px}.sidebar{padding-bottom:56px}.result-footer #save-png{min-height:48px}.import-actions .outline,.import-actions .primary{font-size:14px}.share-actions button{font-size:14px}}
 
 </style></head>
 <body>
 <header class="header"><div class="wrap header-inner"><a class="brand" href="#top"><img class="tiger-brand" src="data:image/png;base64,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" alt=""><span><strong>동물화 체크리스트</strong><small>십이지 캐릭터 동물상 테스트</small></span></a><nav><button id="example" class="quiet-btn">예시 보기</button><a class="quiet-btn" href="#catalog">동물 도감</a><button class="quiet-btn reset" id="reset">초기화</button></nav></div></header>
 <main class="wrap" id="top"><section class="intro"><div class="intro-copy"><div class="eyebrow"><span class="green-dot"></span> 나의 캐릭터를 닮은 동물은?</div><h1>동물화 체크리스트<span class="hero-tiger"> 🐾</span></h1><p>캐릭터 이미지나 동물별 점수를 입력하면<br>십이지 동물화 후보를 추천해 드려요.</p></div><div class="animal-wheel" aria-label="십이지신 동물들"><div class="wheel-label">十二支</div><div id="wheel"></div></div></section>
-<div class="workspace"><div class="editor">
+<div class="quick-nav" aria-label="분석 방법"><a href="#score-panel">결과지 / 점수 입력</a><a href="#image-panel">이미지 분석</a><a href="#checklist-panel" id="jump-checklist">직접 체크</a></div><div class="workspace"><div class="editor">
 <section class="panel identity"><div class="section-heading"><span class="section-icon">✿</span><div><h2>캐릭터 이름</h2><p>선택 입력</p></div></div><label for="char-name" class="sr">캐릭터 이름</label><input id="char-name" maxlength="48" placeholder="캐릭터 이름" autocomplete="off"></section>
-<section class="panel image-panel"><div class="section-heading"><span class="section-icon peach">◉</span><div><h2>이미지로 분석하기</h2><p>이미지만 넣어도 간이 추천 결과가 나와요.</p></div></div>
-<div class="asset-grid"><div class="upload" id="drop" tabindex="0" role="button" aria-label="캐릭터 이미지 선택"><input type="file" id="file" accept="image/*" hidden><div id="upload-empty"><div class="upload-icon">＋</div><strong>캐릭터 이미지 넣기</strong><small>클릭하거나 드래그<br>PNG · JPG · WEBP · 25MB 이하</small></div><img id="portrait" alt="캐릭터 이미지" hidden><button id="remove-img" class="remove-img" hidden type="button" aria-label="이미지 제거">×</button></div><div class="image-info" id="image-info"><div class="image-placeholder"><span>✧</span><strong>이미지 자동 분석</strong><p>색감·명암 대비·선 밀도를 이용해 닮은 분위기의 동물을 추천합니다.</p></div></div></div>
-<p class="note">이미지는 기기 안에서만 처리됩니다. 이미지로만 분석한 결과는 그림의 색과 선에 따른 추정이며 얼굴형이나 성격은 판단하지 않아요.</p></section>
-<section class="panel score-panel"><div class="section-heading"><span class="section-icon lavender">#</span><div><h2>점수 결과지 입력</h2><p>다른 곳에서 분석한 점수를 붙여넣거나 직접 입력하세요.</p></div><span class="count" id="score-count">0/12</span></div>
-<div class="score-import"><div class="score-kind-row"><label for="score-kind">입력하는 점수 종류</label><select id="score-kind"><option value="total">종합 점수 (이미 계산된 결과)</option><option value="personality">성격 점수</option><option value="appearance">외모 점수</option></select><p id="score-mode-help" class="subnote">종합 점수는 별도 가중치 없이 그대로 순위를 매겨요.</p></div><label for="import-data">분석 결과 붙여넣기</label><textarea id="import-data" rows="3" placeholder="호랑이 92&#10;용 81&#10;뱀 64"></textarea><div class="import-actions"><button id="import-btn" class="primary">점수 불러오기</button><label for="result-file" class="outline file-label">TXT · JSON 파일 선택</label><input type="file" id="result-file" accept=".txt,.json,text/plain,application/json" hidden></div><p id="import-status" role="status" class="note">동물 이름과 0~100점 숫자가 나열된 텍스트 또는 JSON 결과지를 지원해요.</p></div>
+<section class="panel score-panel" id="score-panel"><div class="section-heading"><span class="section-icon lavender">#</span><div><h2>점수 결과지 입력</h2><p>분석 결과지를 붙여넣거나 0~100점 숫자를 입력하세요.</p></div><span class="count" id="score-count">0/12</span></div>
+<div class="score-import"><details class="score-kind-row score-settings"><summary>숫자만 입력할 때 점수 종류 설정</summary><label for="score-kind">점수 종류</label><select id="score-kind"><option value="total">종합 점수 (이미 계산된 결과)</option><option value="personality">성격 점수</option><option value="appearance">외모 점수</option></select><p id="score-mode-help" class="subnote">종합 점수는 별도 가중치 없이 그대로 순위를 매겨요.</p></details><label for="import-data">분석 결과 붙여넣기</label><textarea id="import-data" rows="3" placeholder="호랑이 92&#10;용 81&#10;뱀 64"></textarea><div class="import-actions"><button id="import-btn" class="primary">점수 불러오기</button><label for="result-file" class="outline file-label">파일 선택</label><input type="file" id="result-file" accept=".txt,.json,text/plain,application/json" hidden></div><p id="import-status" role="status" class="note">판정 결과지(JSON) 또는 동물별 0~100점 텍스트를 붙여넣으세요.</p></div>
 <details id="direct-details" class="detail-block"><summary><div><strong>동물별 점수 직접 입력</strong><small>0~100점 · 모르는 점수는 비워 두기</small></div></summary><div class="score-fields"><div id="direct-grid" class="direct-grid"></div><div class="score-tools"><button id="zero-fill" class="quiet-btn">빈칸 0점 채우기</button><button id="clear-kind" class="quiet-btn">이 분야 점수 지우기</button></div></div></details>
 <div class="imported-info" id="imported-info" hidden><span id="imported-summary"></span><button id="clear-scores" class="quiet-btn">모든 입력 점수 지우기</button></div>
 </section>
-<section class="panel checklist-panel"><details id="manual-details" class="manual-details"><summary><span class="section-icon">✓</span><div><strong>상세 체크리스트</strong><small>선택 사항 · 직접 분석을 하고 싶을 때만 펼치세요</small></div><span id="manual-count" class="count">0/10</span></summary>
+<section class="panel image-panel" id="image-panel"><div class="section-heading"><span class="section-icon peach">◉</span><div><h2>이미지로 분석하기</h2><p>이미지만 넣어도 간이 추천 결과가 나와요.</p></div></div>
+<div class="asset-grid"><div class="upload" id="drop" tabindex="0" role="button" aria-label="캐릭터 이미지 선택"><input type="file" id="file" accept="image/*" hidden><div id="upload-empty"><div class="upload-icon">＋</div><strong>캐릭터 이미지 넣기</strong><small>클릭하거나 드래그<br>PNG · JPG · WEBP · 25MB 이하</small></div><img id="portrait" alt="캐릭터 이미지" hidden><button id="remove-img" class="remove-img" hidden type="button" aria-label="이미지 제거">×</button></div><div class="image-info" id="image-info"><div class="image-placeholder"><span>✧</span><strong>이미지 자동 분석</strong><p>색감·명암 대비·선 밀도를 이용해 닮은 분위기의 동물을 추천합니다.</p></div></div></div>
+<p class="note">이미지는 기기 안에서만 처리됩니다. 이미지로만 분석한 결과는 그림의 색과 선에 따른 추정이며 얼굴형이나 성격은 판단하지 않아요.</p></section>
+<section class="panel checklist-panel" id="checklist-panel"><details id="manual-details" class="manual-details"><summary><span class="section-icon">✓</span><div><strong>상세 체크리스트</strong><small>선택 사항 · 직접 분석을 하고 싶을 때만 펼치세요</small></div><span id="manual-count" class="count">0/10</span></summary>
 <div class="manual-content"><p class="subnote">체크한 특징의 배점을 자동 계산합니다. 직접 입력한 분야의 점수가 있으면 그 점수를 우선 사용해요.</p>
 <div class="subhead"><h3>외모 · 동물상</h3><span id="visual-count" class="count">0/5</span></div><div class="subhead slim"><h3>직관적인 동물상</h3><span>선택 사항 · 최대 2개</span></div><p class="subnote">이미 떠오르는 동물이 있다면 외모 점수에 가중치를 더해요.</p><div id="look-grid" class="look-grid"></div>
 <div class="subhead"><h3>외모 특징 체크</h3><button id="toggle-weights" class="quiet-btn mini" aria-pressed="false">배점 보기</button></div><div id="visual-questions" class="check-groups"></div>
@@ -36,14 +39,14 @@
 </div></details></section>
 
 </div>
-<aside class="sidebar"><section class="panel result" id="result"><div class="section-heading result-heading"><div class="section-icon result-icon">✳</div><div><h2>동물화 결과</h2><p id="result-subtitle">이미지 또는 점수를 입력해 주세요</p></div></div><div class="weight-box" id="weight-box"><div class="weight-head"><strong>성격·외모 비중</strong><span id="weight-label">성격 65% · 외모 35%</span></div><input type="range" id="weight" min="0" max="100" step="5" value="65" aria-label="성격 분석 비중"><div class="weight-labels"><span>외모 중심</span><span>성격 중심</span></div></div><div id="result-body" aria-live="polite"></div><div class="result-footer"><button id="copy-result" disabled class="outline wide">결과 복사</button><details class="scoring"><summary>점수 계산 방식</summary><p>종합 점수를 입력하면 그대로 순위로 사용합니다. 성격 또는 외모 점수를 입력하면 같은 분야 체크리스트보다 입력 점수를 우선해요. 외모 점수가 없다면 이미지의 색감·대비·선 밀도를 활용할 수 있습니다. 두 분야의 점수가 모두 있을 때 비중을 적용하며, 필요한 값이 비어 있는 동물은 순위에서 제외합니다.</p><p>상세 체크리스트는 각 그룹마다 선택한 특징의 동물별 배점 중 가장 높은 점수(1~3점)를 반영합니다. 직관적 동물상 선택 시 외모 체크 75%, 동물상 25%. 이미지 스타일은 체크리스트 기반 외모 점수의 10%만 보조 반영합니다.</p><p>S 80점 이상 · A 65점 이상 · B 45점 이상 · C 45점 미만.</p></details><p class="note">캐릭터 창작을 위한 분류 도구이며 실제 성격이나 관상을 판별하지 않습니다.</p></div></section></aside></div>
+<aside class="sidebar"><section class="panel result" id="result"><div class="section-heading result-heading"><div class="section-icon result-icon">✳</div><div><h2>동물화 결과</h2><p id="result-subtitle">이미지 또는 점수를 입력해 주세요</p></div></div><div class="weight-box" id="weight-box"><div class="weight-head"><strong>성격·외모 비중</strong><span id="weight-label">성격 65% · 외모 35%</span></div><input type="range" id="weight" min="0" max="100" step="5" value="65" aria-label="성격 분석 비중"><div class="weight-labels"><span>외모 중심</span><span>성격 중심</span></div></div><div id="result-body" aria-live="polite"></div><div class="result-footer"><button id="save-png" disabled class="primary wide">PNG 이미지 저장</button><div class="share-actions"><button id="copy-result" disabled class="outline">텍스트 복사</button><button id="copy-json" disabled class="outline">결과지 복사</button></div><details class="scoring"><summary>점수 계산 방식</summary><p>종합 점수를 입력하면 그대로 순위로 사용합니다. 성격 또는 외모 점수를 입력하면 같은 분야 체크리스트보다 입력 점수를 우선해요. 외모 점수가 없다면 이미지의 색감·대비·선 밀도를 활용할 수 있습니다. 두 분야의 점수가 모두 있을 때 비중을 적용하며, 필요한 값이 비어 있는 동물은 순위에서 제외합니다.</p><p>상세 체크리스트는 각 그룹마다 선택한 특징의 동물별 배점 중 가장 높은 점수(1~3점)를 반영합니다. 직관적 동물상 선택 시 외모 체크 75%, 동물상 25%. 이미지 스타일은 체크리스트 기반 외모 점수의 10%만 보조 반영합니다.</p><p>S 80점 이상 · A 65점 이상 · B 45점 이상 · C 45점 미만.</p></details><p class="note">캐릭터 창작을 위한 분류 도구이며 실제 성격이나 관상을 판별하지 않습니다.</p></div></section></aside></div>
 <section id="catalog" class="catalog"><div class="catalog-heading"><div><h2>십이지 동물 도감</h2><p>12종의 대표적인 창작 키워드</p></div><a href="#top" class="quiet-btn">맨 위로</a></div><div class="catalog-grid" id="catalog-grid"></div></section><footer>동물화 체크리스트 <span>·</span> 이미지와 분석 정보는 서버에 전송하지 않습니다.</footer></main>
 <button id="mobile-result" class="primary mobile-result" hidden>결과 보기</button><div id="toast" role="status" aria-live="polite"></div>
 <script>
 const ANIMALS=[
 ["쥐","子","🐭","재치 · 영리함 · 기민함","m","작은 기척도 놓치지 않는 재치 있는 관찰자",[3,4,4]],
 ["소","丑","🐮","성실함 · 침착함 · 듬직함","o","자신의 속도를 지키는 든든한 친구",[4,2,2]],
-["호랑이","寅","🐯","당당함 · 용기 · 카리스마","t","존재감과 강한 카리스마가 돋보이는 맹수",[5,5,4]],
+["호랑이","寅","🐯","강단 · 보호 본능 · 독립심","t","든든하게 지키는 호랑이부터 서늘하고 단호한 호랑이까지",[5,5,4]],
 ["토끼","卯","🐰","섬세함 · 온순함 · 사랑스러움","r","부드러운 인상과 섬세한 감각이 매력적인 친구",[3,2,2]],
 ["용","辰","🐲","위엄 · 야망 · 독창성","d","독특한 분위기와 큰 꿈을 가진 존재",[2,5,5]],
 ["뱀","巳","🐍","신비로움 · 지략 · 절제","s","차분하고 속을 읽기 어려운 전략가",[1,4,3]],
@@ -60,19 +63,20 @@ const APPEARANCE=[
 ["V12","날카롭고 올라간 눈꼬리","t3 s3 d2 c2"],
 ["V13","처진 눈꼬리, 순하고 졸린 눈","g3 k3 o2 p2 r1"],
 ["V14","작고 또렷한 눈, 민첩한 시선","m3 c3 a2 s1"],
-["V15","길고 깊은 눈매, 묘하게 신비로운 눈","h3 d3 s2 t2"]
+["V15","길고 깊은 눈매, 묘하게 신비로운 눈","h3 d3 s2 t3"],
+["V16","또렷하고 흔들림 없는 강한 시선","t3 d2 c2 s1"]
 ]},
 {title:"얼굴 윤곽",detail:"얼굴형, 턱선, 볼",options:[
 ["V21","둥글고 말랑한 볼, 짧은 턱","p3 r3 g2 a2 k1"],
-["V22","작은 V라인, 뾰족하고 얇은 턱","m3 s3 r2 c1"],
+["V22","작은 V라인, 뾰족하고 얇은 턱","m3 s3 r2 c1 t2"],
 ["V23","각진 턱과 도드라진 윤곽","t3 d3 c2 o2"],
 ["V24","길고 가늘게 뻗은 얼굴","h3 s3 d2 c2"],
-["V25","넓고 안정감 있는 하관","o3 k3 t2 p2 g1"]
+["V25","넓고 안정감 있는 하관","o3 k3 t3 p2 g1"]
 ]},
 {title:"코·입과 표정",detail:"표정이나 얼굴의 중심부",options:[
 ["V31","오밀조밀한 이목구비와 작은 입","m3 r3 g2 a1"],
-["V32","얇거나 미소가 적은 입, 무표정","s3 d3 t2 c2"],
-["V33","크고 또렷한 코·입, 자신 있는 표정","h3 c3 t2 d2 o1"],
+["V32","얇거나 미소가 적은 입, 무표정","s3 d3 t3 c2"],
+["V33","크고 또렷한 코·입, 자신 있는 표정","h3 c3 t3 d2 o1"],
 ["V34","잘 웃고 표정이 풍부함","a3 k3 p2 m2"],
 ["V35","편안하고 둥근 미소, 푸근한 인상","p3 o3 g3 k2 r1"]
 ]},
@@ -81,7 +85,8 @@ const APPEARANCE=[
 ["V42","길고 유연한 실루엣","s3 h3 d2 c1"],
 ["V43","크고 탄탄한 체격, 강한 골격","t3 o3 d3 h2 k2"],
 ["V44","둥글고 포근한 실루엣","g3 p3 o2 k1"],
-["V45","날렵하고 활동적인 체형","a3 c3 k2 h2 m2"]
+["V45","날렵하고 활동적인 체형","a3 c3 k2 h2 m2 t2"],
+["V46","체격과 무관하게 단단하고 절제된 자세","t3 d2 c2 s1"]
 ]},
 {title:"전체적인 분위기",detail:"한눈에 느껴지는 동물상",options:[
 ["V51","강렬하고 위엄 있는 맹수상","t3 d3 o2 c1"],
@@ -89,7 +94,9 @@ const APPEARANCE=[
 ["V53","차갑고 신비로운 분위기","s3 d3 h2 t2"],
 ["V54","밝고 생기 넘치는 친근한 인상","a3 k3 h2 c2"],
 ["V55","느긋하고 평온한 분위기","o3 g3 p3 k2"],
-["V56","단정하고 화려하거나 까칠한 인상","c3 d2 m2 s2"]
+["V56","단정하고 화려한 인상","c3 d2 m2 s2"],
+["V57","서늘하고 까칠한 고양잇과 인상","t3 s2 c2 d1"],
+["V58","묵직하고 안정적인 존재감, 여유로운 맹수상","t3 o2 d2 k1"]
 ]}
 ];
 const PERSONALITY=[
@@ -98,35 +105,40 @@ const PERSONALITY=[
 ["P12","먼저 다가가고 좋아하는 사람을 챙긴다","k3 p3 a2 h2"],
 ["P13","독립적이며 자기 영역과 거리를 중요하게 여긴다","t3 s3 d3 h2"],
 ["P14","장난스럽고 대화하며 분위기를 띄운다","a3 m3 k2 c2"],
-["P15","소수에게 충실하고 약속을 끝까지 지킨다","o3 k3 g2 t2"]
+["P15","소수에게 충실하고 약속을 끝까지 지킨다","o3 k3 g2 t2"],
+["P16","자기 사람에게만 살갑고 보호하며 관계를 주도한다","t3 k2 o2 s1"]
 ]},
 {title:"판단 방식",detail:"문제를 해결하고 선택하는 방식",options:[
 ["P21","상황을 재빨리 읽고 기지를 발휘한다","m3 a3 c2 s2"],
 ["P22","계획을 세우고 신중하게 행동한다","s3 o3 c3 m2"],
 ["P23","자기 기준과 신념으로 거침없이 선택한다","t3 d3 c2 h2"],
 ["P24","감정과 상대의 입장을 먼저 생각한다","g3 r3 k2 p2"],
-["P25","직관을 따르고 즉흥적인 모험을 즐긴다","h3 a3 d2 p2"]
+["P25","직관을 따르고 즉흥적인 모험을 즐긴다","h3 a3 d2 p2"],
+["P26","자기 원칙과 소신이 강하며 필요할 때 단호하게 책임진다","t3 o2 d2 c1"]
 ]},
 {title:"감정 표현",detail:"기쁨, 슬픔, 애정이 드러나는 방식",options:[
 ["P31","표정이나 말로 솔직하게 티가 난다","k3 a3 c3 h2"],
 ["P32","감정을 속에 숨기고 쉽게 읽히지 않는다","s3 t3 d3 o2"],
 ["P33","섬세하고 작은 자극에도 마음이 잘 움직인다","r3 g3 m2"],
-["P34","침착하고 느긋하며 웬만하면 흔들리지 않는다","o3 p3 g2 s2"],
-["P35","자존심이 강하고 칭찬·인정에 민감하다","c3 d3 t2 m2"]
+["P34","침착하고 느긋하며 웬만하면 흔들리지 않는다","o3 p3 g2 s2 t2"],
+["P35","자존심이 강하고 칭찬·인정에 민감하다","c3 d3 t2 m2"],
+["P36","겉으로 무심하거나 까칠하지만 친한 사람 앞에서는 약해진다","t3 s2 r2 c1"]
 ]},
 {title:"갈등에 대처하는 방식",detail:"곤란하거나 화가 나는 상황",options:[
 ["P41","정면으로 맞서고 필요한 전투를 피하지 않는다","t3 d3 c2 h2"],
 ["P42","조용히 관찰하고 타이밍을 기다린다","s3 m3 o2 r1"],
 ["P43","충돌을 피하고 서로 합의할 길을 찾는다","g3 r3 p2 k2"],
 ["P44","곤란해도 묵묵히 버티며 책임을 완수한다","o3 k3 t2 g2"],
-["P45","농담, 임기응변으로 분위기를 전환한다","a3 m3 h2 p2"]
+["P45","농담, 임기응변으로 분위기를 전환한다","a3 m3 h2 p2"],
+["P46","쉽게 물러서지 않고 자기 사람이나 경계를 지킨다","t3 k2 o2 s2"]
 ]},
 {title:"생활 태도와 에너지",detail:"일상에서 반복해서 드러나는 기질",options:[
 ["P51","호기심이 많고 새로운 일이 재미있다","m3 a3 h3 d2"],
 ["P52","꾸준하고 부지런하며 루틴을 지킨다","o3 c3 k2 s2"],
 ["P53","큰 목표를 세우고 자신만의 길을 개척한다","d3 t3 h3"],
 ["P54","평화와 안정을 좋아하고 감각적으로 섬세하다","g3 r3 o2 s1"],
-["P55","즐거움과 휴식을 챙기고 낙천적으로 산다","p3 g2 k2 a2 h1"]
+["P55","즐거움과 휴식을 챙기고 낙천적으로 산다","p3 g2 k2 a2 h1"],
+["P56","자기 영역과 기준을 지키며 혼자서도 안정적이다","t3 s2 o2 d1"]
 ]}
 ];
 const GRADES=[
@@ -175,12 +187,12 @@ document.addEventListener("change",e=>{
  const el=e.target;if(!el.matches("[data-option]"))return;
  const kind=el.dataset.kind,id=el.dataset.option,selected=kind==="v"?v:p,groups=kind==="v"?APPEARANCE:PERSONALITY,g=groups.find(g=>g.options.some(o=>o.id===id));
  if(el.checked){if(g.options.filter(o=>selected.has(o.id)).length>=2){el.checked=false;say("항목당 최대 2개의 특징을 체크할 수 있어요.");return;}selected.add(id);}else selected.delete(id);
- updateCounts();calculate();
+ updateCounts();renderScoreSummary();calculate();
 });
 document.addEventListener("click",e=>{
  const look=e.target.closest("[data-look]"),clear=e.target.closest("[data-clear]");
  if(look){const id=look.dataset.look;if(looks.has(id))looks.delete(id);else if(looks.size>=2){say("동물상은 최대 2개까지 골라주세요.");return;}else looks.add(id);renderLooks();calculate();}
- if(clear){const [type,i]=clear.dataset.clear.split(":"),groups=type==="v"?APPEARANCE:PERSONALITY,sel=type==="v"?v:p;groups[+i].options.forEach(o=>{sel.delete(o.id);const el=document.querySelector('[data-option="'+o.id+'"]');if(el)el.checked=false;});updateCounts();calculate();}
+ if(clear){const [type,i]=clear.dataset.clear.split(":"),groups=type==="v"?APPEARANCE:PERSONALITY,sel=type==="v"?v:p;groups[+i].options.forEach(o=>{sel.delete(o.id);const el=document.querySelector('[data-option="'+o.id+'"]');if(el)el.checked=false;});updateCounts();renderScoreSummary();calculate();}
 });
 $("toggle-weights").addEventListener("click",()=>{let on=document.body.classList.toggle("show-weights");$("toggle-weights").setAttribute("aria-pressed",String(on));$("toggle-weights").textContent=on?"배점 숨기기":"배점 보기";});
 function groupMatch(animal,groups,selected){
@@ -217,8 +229,8 @@ function renderScoreSummary(){
  const counts=Object.entries(bank).map(([kind,values])=>[kind,Object.keys(values).length]);
  const active=counts.filter(x=>x[1]>0);
  $("score-count").textContent=(active.length?Math.max(...active.map(x=>x[1])):0)+"/12";
- $("imported-info").hidden=!active.length;
- $("imported-summary").textContent=active.map(([kind,n])=>scoreKinds[kind]+" "+n+"종").join(" · ")+(hasBank("total")?" · 종합 점수 우선":"");
+ $("imported-info").hidden=!active.length&&!v.size&&!p.size&&!looks.size;
+ $("imported-summary").textContent=active.length?active.map(([kind,n])=>scoreKinds[kind]+" "+n+"종").join(" · ")+(hasBank("total")?" · 종합 점수 우선":""):"체크 항목 "+(v.size+p.size)+"개 · 동물상 "+looks.size+"종";
 }
 function renderDirect(){
  const kind=$("score-kind").value;
@@ -227,6 +239,8 @@ function renderDirect(){
  renderScoreSummary();
 }
 $("score-kind").addEventListener("change",renderDirect);
+$("direct-details").addEventListener("toggle",()=>{if($("direct-details").open)document.querySelector(".score-settings").open=true;});
+$("jump-checklist").addEventListener("click",()=>$("manual-details").open=true);
 $("direct-grid").addEventListener("input",e=>{
  let field=e.target;if(!field.matches(".direct-input"))return;
  const kind=$("score-kind").value,id=field.dataset.scoreid,raw=field.value;
@@ -235,7 +249,7 @@ $("direct-grid").addEventListener("input",e=>{
 });
 $("zero-fill").addEventListener("click",()=>{let kind=$("score-kind").value;for(const a of animals)if(bankValue(kind,a.id)===null)bank[kind][a.id]=0;renderDirect();calculate();say("빈칸을 0점으로 채웠어요.");});
 $("clear-kind").addEventListener("click",()=>{bank[$("score-kind").value]={};renderDirect();calculate();say("이 분야 점수를 지웠어요.");});
-$("clear-scores").addEventListener("click",()=>{for(let k of Object.keys(bank))bank[k]={};$("import-data").value="";resetImportStatus();renderDirect();calculate();say("입력한 점수를 지웠어요.");});
+$("clear-scores").addEventListener("click",()=>{for(let k of Object.keys(bank))bank[k]={};v=new Set();p=new Set();looks=new Set();$("import-data").value="";resetImportStatus();sync();say("입력한 결과를 지웠어요.");});
 function calculate(){
  const w=+$("weight").value/100,nP=countGroups(PERSONALITY,p),nV=countGroups(APPEARANCE,v),state=domainState(),hasP=state.personality,hasV=state.appearance;
  $("weight-label").textContent=state.total?"종합 점수 그대로 적용":"성격 "+Math.round(w*100)+"% · 외모 "+Math.round((1-w)*100)+"%";
@@ -247,7 +261,7 @@ function calculate(){
  const hasInputs=state.total||hasP||hasV;
  $("result-subtitle").textContent=hasInputs?"점수를 확인해 주세요":"이미지 또는 점수를 입력해 주세요";
  $("result-body").innerHTML='<div class="result-empty"><span class="empty-paw">?</span><h3>'+(hasInputs?'비교할 수 있는 공통 점수가 없어요':'어떤 동물과 닮았을까요?')+'</h3><p>'+(hasInputs?'성격과 외모 점수의 동물 이름을 맞추거나<br>한 분야의 비중을 100%로 조정하세요.':'이미지를 넣거나 0~100점 점수를 입력하면<br>체크리스트 없이도 추천이 나와요.')+'</p></div>';
- $("copy-result").disabled=true;$("mobile-result").hidden=true;markCatalog();return;
+ $("copy-result").disabled=true;$("save-png").disabled=true;$("copy-json").disabled=true;$("mobile-result").hidden=true;markCatalog();return;
  }
  const top=ranking[0],tied=ranking.filter(x=>Math.abs(x.score-top.score)<1e-8),g=gradeFor(top.score),name=$("char-name").value.trim(),imgOnly=hasV&&!hasBank("appearance")&&!nV&&!looks.size&&!!(s&&enabledStyle);
  let category=state.total?"입력한 종합 점수":hasP&&hasV?"외모·성격 종합":hasP?"성격 기준":imgOnly?"이미지 분위기 기준":"외모 기준";
@@ -274,11 +288,42 @@ function calculate(){
  }
  if(ranking.length<12)out+='<div class="unranked">미입력 또는 비교 불가: '+all.filter(a=>a.score===null).map(a=>a.name).join(", ")+'</div>';
  out+='<div class="result-meta">'+(state.total?"입력한 종합 점수 사용":hasP&&hasV?"설정한 성격·외모 비중 적용":hasP?"성격 점수만 사용":imgOnly?"이미지 스타일 점수만 사용":"외모 점수만 사용")+'</div>';
- $("result-body").innerHTML=out;$("copy-result").disabled=false;$("mobile-result").hidden=false;$("mobile-result").textContent=top.emoji+" "+top.name+" "+showScore(top.score)+" · 결과 보기";markCatalog();
+ $("result-body").innerHTML=out;$("copy-result").disabled=false;$("save-png").disabled=false;$("copy-json").disabled=false;$("mobile-result").hidden=false;$("mobile-result").textContent=top.emoji+" "+top.name+" "+showScore(top.score)+" · 결과 보기";markCatalog();
 }
 $("mobile-result").addEventListener("click",()=>$("result").scrollIntoView({behavior:"smooth",block:"start"}));$("weight").addEventListener("input",calculate);$("char-name").addEventListener("input",calculate);
 async function copy(text){try{if(navigator.clipboard&&navigator.clipboard.writeText){await navigator.clipboard.writeText(text);return true;}}catch(e){}try{let a=document.createElement("textarea");a.value=text;a.style.position="fixed";a.style.left="-9999px";document.body.appendChild(a);a.select();let ok=document.execCommand("copy");a.remove();return ok;}catch(e){return false;}}
 $("copy-result").addEventListener("click",async()=>{if(!ranking.length)return;const name=$("char-name").value.trim()||"캐릭터",best=ranking[0];let txt="🐯 동물화 체크리스트 — "+name+"\n"+$("result-subtitle").textContent+"\n"+ranking.map((a,i)=>(i+1)+". "+a.emoji+" "+a.name+" "+showScore(a.score)+" ["+gradeFor(a.score).key+"]").join("\n")+"\n추천: "+best.tags+"\n"+$("weight-label").textContent+"\n※ 창작용 동물화 분류";say(await copy(txt)?"결과를 복사했어요!":"복사에 실패했어요.");});
+$("copy-json").addEventListener("click",async()=>{
+ const scoreMap=(f)=>Object.fromEntries(animals.map(a=>{const item=ranking.find(x=>x.id===a.id);const n=item?f(item):null;return [a.name,n===null||n===undefined?null:+n.toFixed(6)];}));
+ const data={name:$("char-name").value.trim()||"캐릭터",total_scores:scoreMap(a=>a.score),personality_scores:scoreMap(a=>a.personality.score),appearance_scores:scoreMap(a=>a.appearance)};
+ say(await copy(JSON.stringify(data))?"결과지 JSON을 복사했어요!":"복사하지 못했어요.");
+});
+function saveResultPng(){
+ if(!ranking.length)return;
+ const name=$("char-name").value.trim()||"캐릭터",top=ranking[0],g=gradeFor(top.score),c=document.createElement("canvas");c.width=1080;c.height=1560;const ctx=c.getContext("2d");
+ const palette={bg:"#f4f1e7",paper:"#fffefa",ink:"#263831",muted:"#728071",line:"#e2e7da",green:"#315742"};
+ const font=(size,weight=500)=>{ctx.font=weight+" "+size+'px "Pretendard","Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",sans-serif';};
+ function rect(x,y,w,h,r,color){ctx.beginPath();ctx.roundRect(x,y,w,h,r);ctx.fillStyle=color;ctx.fill();}
+ function txt(str,x,y,size=30,color=palette.ink,weight=500,align="left"){font(size,weight);ctx.fillStyle=color;ctx.textAlign=align;ctx.textBaseline="middle";ctx.fillText(str,x,y);}
+ function fit(str,max,size,weight=600){font(size,weight);if(ctx.measureText(str).width<=max)return str;let chars=Array.from(str);while(chars.length&&ctx.measureText(chars.join("")+"…").width>max)chars.pop();return chars.join("")+"…";}
+ function gradePill(grade,x,y){rect(x,y,62,41,12,grade.color);txt(grade.key,x+31,y+21,25,"#fff",800,"center");}
+ rect(0,0,1080,1560,0,palette.bg);rect(45,45,990,1470,38,palette.paper);
+ txt("동물화 체크리스트",90,105,36,palette.green,800);txt("十二支",986,105,30,palette.muted,500,"right");
+ txt(fit(name,880,42,750),90,170,42,palette.ink,750);
+ rect(90,220,900,294,27,"#e8efe3");rect(112,243,225,247,22,"#f7f7ef");txt(top.emoji,225,367,126,palette.ink,500,"center");
+ const tied=ranking.filter(a=>Math.abs(a.score-top.score)<1e-8);
+ txt(tied.length>1?"공동 1위":"가장 높은 점수",375,265,27,palette.green,650);
+ txt(top.name+" · "+top.han,375,335,56,palette.ink,800);gradePill(g,375,380);txt(showScore(top.score),452,401,39,palette.ink,800);
+ txt(fit(tied.length>1?tied.map(a=>a.name).join(" · "):top.tags,570,26),375,464,26,palette.green,650);
+ txt("동물별 점수",90,559,32,palette.ink,800);txt("등급",986,559,25,palette.muted,550,"right");
+ const all=[...ranking,...animals.filter(a=>!ranking.some(r=>r.id===a.id)).map(a=>({...a,score:null}))];
+ all.forEach((a,i)=>{const y=596+i*65, gr=a.score===null?null:gradeFor(a.score);if(i%2===0)rect(90,y,900,58,12,"#f5f6ef");txt(a.emoji,125,y+29,32,palette.ink,500,"center");txt(a.name,160,y+29,27,palette.ink,680);rect(332,y+19,410,20,10,"#e3e6dc");if(gr&&a.score>0)rect(332,y+19,410*a.score/100,20,10,gr.color);txt(showScore(a.score),865,y+29,27,palette.ink,700,"right");if(gr)gradePill(gr,907,y+9);else txt("—",938,y+30,25,palette.muted,500,"center");});
+ const mode=$("weight-label").textContent, subtitle=$("result-subtitle").textContent;
+ txt(fit(subtitle,880,23),90,1405,23,palette.muted,500);txt(fit(mode,880,23),90,1441,23,palette.muted,500);
+ txt("창작용 동물화 추천 · 실제 성격 진단이 아닙니다.",540,1481,22,palette.muted,500,"center");
+ c.toBlob(blob=>{if(!blob){say("PNG를 생성하지 못했어요.");return;}const url=URL.createObjectURL(blob),link=document.createElement("a");link.href=url;link.download=(name.replace(/[\\/:*?"<>|]/g,"_").slice(0,48)||"캐릭터")+"-동물화.png";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(url),30000);say("PNG 저장을 시작했어요.");},"image/png");
+}
+$("save-png").addEventListener("click",saveResultPng);
 function normalizeNumber(value){
  if(value===null||value===undefined||value==="")return null;
  if(typeof value!=="string"&&typeof value!=="number")throw new Error("점수는 0~100 사이 숫자로 입력해 주세요.");
@@ -319,13 +364,13 @@ function validateSelection(data,groups,label){
 }
 function parseResult(raw,kind="total"){
  if(!raw.trim())throw new Error("먼저 분석 결과를 입력해 주세요.");
- const obj=extractObject(raw),next={total:{},personality:{},appearance:{}},result={bank:next,name:null,legacy:null};
+ const obj=extractObject(raw),next={total:{},personality:{},appearance:{}},result={bank:next,name:null,legacy:null,complete:false};
  if(obj){
   if(Array.isArray(obj))next[kind]=normalizeBank(obj);
   else{
    if(typeof obj.name==="string")result.name=obj.name.trim().slice(0,48);
    if("scores" in obj||"total_scores" in obj||"personality_scores" in obj||"appearance_scores" in obj){
-    next.total=normalizeBank(obj.total_scores??obj.scores);next.personality=normalizeBank(obj.personality_scores);next.appearance=normalizeBank(obj.appearance_scores);
+    next.total=normalizeBank(obj.total_scores??obj.scores);next.personality=normalizeBank(obj.personality_scores);next.appearance=normalizeBank(obj.appearance_scores);result.complete=("personality_scores" in obj&&"appearance_scores" in obj);
    }else if(Array.isArray(obj.appearance)||Array.isArray(obj.personality)){
     const direct=obj.animal_looks??[];if(!Array.isArray(direct)||direct.length>2||direct.some(n=>!animals.find(a=>a.name===n)))throw new Error("동물상은 십이지 동물 이름 최대 2개여야 해요.");
     result.legacy={v:validateSelection(obj.appearance,APPEARANCE,"외모"),p:validateSelection(obj.personality,PERSONALITY,"성격"),looks:new Set(direct.map(n=>animals.find(a=>a.name===n).id))};
@@ -346,14 +391,18 @@ function parseResult(raw,kind="total"){
  if(result.legacy&&!result.legacy.v.size&&!result.legacy.p.size&&!result.legacy.looks.size)throw new Error("결과지에 선택된 특징이 없어요.");
  return result;
 }
-function resetImportStatus(){const status=$("import-status");status.textContent="동물 이름과 0~100점 숫자가 나열된 텍스트 또는 JSON 결과지를 지원해요.";status.style.color="";}
+function resetImportStatus(){const status=$("import-status");status.textContent="판정 결과지(JSON) 또는 동물별 0~100점 텍스트를 붙여넣으세요.";status.style.color="";}
 function applyImport(raw,quiet=false){
  const status=$("import-status");
  try{
   const result=parseResult(raw,$("score-kind").value);
   // Replace only the fields included by this result, so a separate personality or appearance import can be combined.
-  if(result.legacy){
+  if(result.legacy||result.complete){
    for(let k of Object.keys(bank))bank[k]={};
+   v=new Set();p=new Set();looks=new Set();$("weight").value=65;enabledStyle=false;imageGeneration++;showImageMetrics();
+   $("char-name").value=result.name??"";
+  }
+  if(result.legacy){
    v=result.legacy.v;p=result.legacy.p;looks=result.legacy.looks;
   }else{
    if(Object.keys(result.bank.total).length){bank.total=result.bank.total;}
@@ -365,7 +414,8 @@ function applyImport(raw,quiet=false){
    else if(Object.keys(result.bank.appearance).length)$("score-kind").value="appearance";
   }
   if(result.name)$("char-name").value=result.name;
-  sync();status.textContent=result.legacy?"✓ 분석 결과를 불러왔어요. 상세 체크리스트를 펼칠 필요는 없어요.":"✓ 점수를 불러왔어요. 바로 추천 결과가 계산됩니다.";status.style.color="var(--green)";say("결과를 불러왔어요.");
+  $("manual-details").open=false;$("direct-details").open=false;
+  sync();status.textContent=result.legacy?"✓ 분석 결과를 불러왔어요. 고정 배점으로 계산했습니다.":"✓ 점수를 불러왔어요. 바로 추천 결과가 계산됩니다.";status.style.color="var(--green)";say("결과를 불러왔어요.");
   return true;
  }catch(e){if(!quiet){status.textContent=e.message;status.style.color="#a44b37";say("입력한 점수를 확인해 주세요.");}return false;}
 }
